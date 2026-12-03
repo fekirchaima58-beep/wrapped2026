@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f6a6c8">
+<title>Chaima's 2026 Wrapped — The Creative Chaos Edition</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--pink:#ff8fbd;--hot:#ff4f9a;--lav:#b8a1ff;--lime:#d9ff68;--blue:#8ee7ef;--ink:#24182d;--paper:#fff8f3;--cream:#ffe9d9;--muted:#796b7c;--line:rgba(36,24,45,.14);--shadow:0 18px 50px rgba(62,31,67,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden;cursor:default}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(rgba(36,24,45,.09) .7px,transparent .7px);background-size:17px 17px;opacity:.35}
+button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.mono{font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.13em;font-size:.68rem}.display{font-family:'Space Grotesk',sans-serif;letter-spacing:-.075em;line-height:.88;font-weight:700}.wrap{width:min(1120px,calc(100% - 42px));margin:auto}.topbar{position:fixed;top:0;left:0;right:0;z-index:50;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,248,243,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.brand{font:700 .9rem 'Space Grotesk';display:flex;gap:9px;align-items:center}.brand-mark{width:25px;height:25px;border-radius:8px;background:var(--hot);display:grid;place-items:center;color:white;transform:rotate(-8deg)}.top-actions{display:flex;gap:9px;align-items:center}.pill{border:1px solid var(--line);border-radius:99px;padding:9px 14px;background:white;font-size:.75rem;font-weight:700;transition:.2s}.pill:hover{transform:translateY(-2px);box-shadow:0 6px 15px #24182d18}.music-btn{background:var(--ink);color:white;border-color:var(--ink)}.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--hot);z-index:60;box-shadow:0 0 12px #ff4f9a88}
+section{position:relative;padding:112px 0;overflow:hidden}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:8px 12px;background:#fff9;font-size:.7rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 4px #ff4f9a22}.hero{min-height:100svh;display:flex;align-items:center;padding-top:130px;background:linear-gradient(130deg,#ffd9e8 0%,#fff2e8 47%,#d9d0ff 100%)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:center}.hero h1{font-size:clamp(4.5rem,11vw,9.4rem);margin:25px 0 20px;max-width:800px}.hero h1 em{font-style:normal;color:var(--hot);text-shadow:5px 5px 0 white}.hero-copy{font-size:1.05rem;line-height:1.65;max-width:480px;color:#55445b}.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}.cta{border:0;border-radius:14px;background:var(--ink);color:white;padding:14px 19px;font-weight:800;box-shadow:5px 5px 0 var(--lime);transition:.2s}.cta:hover{transform:translate(-2px,-3px);box-shadow:8px 8px 0 var(--lime)}.secondary{background:white;color:var(--ink);box-shadow:none;border:1px solid var(--line)}.hero-art{min-height:440px;position:relative;display:grid;place-items:center}.disc{width:min(360px,75vw);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle at center,#2a1a32 0 2px,#4b3151 3px 5px,#24182d 6px 8px);box-shadow:20px 25px 0 #ff8fbd77,0 30px 60px #3d214744;position:relative;animation:spin 16s linear infinite}.disc:before{content:"";position:absolute;inset:34%;border-radius:50%;background:var(--lime);border:9px solid var(--hot);box-shadow:inset 0 0 0 5px white}.disc:after{content:"CH.";position:absolute;inset:0;display:grid;place-items:center;font:800 1.5rem 'Space Grotesk';z-index:1;transform:translateY(1px)}@keyframes spin{to{transform:rotate(360deg)}}.sticker{position:absolute;padding:14px 17px;border-radius:16px;background:var(--lime);font-weight:900;box-shadow:5px 6px 0 var(--ink);transform:rotate(9deg);animation:bob 3s ease-in-out infinite}.sticker.one{top:25px;right:5px}.sticker.two{bottom:28px;left:0;background:white;transform:rotate(-9deg);animation-delay:.6s}.spark{position:absolute;font-size:2rem;animation:bob 2.8s ease-in-out infinite}.spark.s1{top:9%;left:5%}.spark.s2{right:4%;bottom:12%;animation-delay:.8s}@keyframes bob{50%{translate:0 -12px;rotate:4deg}}.scrollhint{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;display:flex;gap:10px;align-items:center;color:#6d596f}.scrollhint span{animation:down 1.2s infinite}@keyframes down{50%{transform:translateY(6px)}}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:38px}.section-head h2{font-size:clamp(3rem,7vw,6.2rem);margin:14px 0 0}.section-head p{max-width:300px;color:var(--muted);line-height:1.6}.manifesto{background:var(--ink);color:white}.manifesto .eyebrow{border-color:#ffffff35}.manifesto .section-head p{color:#d0c3d5}.manifesto .section-head h2 em{color:var(--lime);font-style:normal}.orbit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.orbit-card{min-height:230px;padding:26px;border-radius:24px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:.3s;cursor:pointer}.orbit-card:hover{transform:translateY(-7px) rotate(-.5deg)}.orbit-card:nth-child(1){background:var(--pink);color:var(--ink)}.orbit-card:nth-child(2){background:var(--lime);color:var(--ink)}.orbit-card:nth-child(3){background:var(--lav);color:var(--ink)}.orbit-card:nth-child(4){background:var(--blue);color:var(--ink)}.orbit-card .big{font:700 clamp(2.3rem,5vw,4.2rem)/.92 'Space Grotesk';letter-spacing:-.07em;max-width:400px}.orbit-card small{font-weight:800;letter-spacing:.1em;text-transform:uppercase}.orbit-card .emoji{position:absolute;right:22px;top:15px;font-size:3.5rem;filter:drop-shadow(3px 4px 0 #24182d22);transition:.4s}.orbit-card:hover .emoji{transform:rotate(18deg) scale(1.2)}.tapnote{font-size:.72rem;opacity:.7;margin-top:12px}
+.stats{background:#fff}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{padding:25px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#fff,#fff4f8);box-shadow:var(--shadow);min-height:190px}.stat .num{font:700 clamp(3.5rem,7vw,5.6rem)/1 'Space Grotesk';letter-spacing:-.09em;color:var(--hot)}.stat p{margin:10px 0 0;font-weight:700;max-width:210px}.stat small{color:var(--muted)}.genre-list{display:grid;gap:17px;margin-top:34px}.genre{display:grid;grid-template-columns:190px 1fr 50px;gap:16px;align-items:center}.genre-name{font-weight:800}.track{height:15px;border-radius:99px;background:#f1e8ed;overflow:hidden}.fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--hot),var(--lav),var(--blue));transition:width 1.3s cubic-bezier(.2,.8,.2,1)}.percent{font:500 .8rem 'DM Mono';text-align:right}
+.timeline{background:#f0eaff}.timeline-list{position:relative;max-width:850px;margin:0 auto}.timeline-list:before{content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:#b8a1ff}.moment{position:relative;padding:0 0 27px 65px}.moment:before{content:"";position:absolute;left:11px;top:5px;width:20px;height:20px;border-radius:50%;background:var(--hot);border:4px solid white;box-shadow:0 0 0 2px var(--lav)}.moment-card{background:white;border-radius:20px;padding:22px 24px;box-shadow:0 12px 30px #493b6710;transition:.25s}.moment-card:hover{transform:translateX(7px)}.moment-card h3{font:700 1.5rem 'Space Grotesk';margin:7px 0}.moment-card p{margin:0;color:var(--muted);line-height:1.6}.moment .mono{color:var(--hot)}
+.interactive{background:linear-gradient(135deg,#ffe6ef,#fff8ef)}.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.quote{border:0;text-align:left;padding:25px;border-radius:22px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);transition:.25s;position:relative;overflow:hidden}.quote:nth-child(1){background:var(--lime)}.quote:nth-child(2){background:var(--lav)}.quote:nth-child(3){background:var(--blue)}.quote:hover{transform:translateY(-8px) rotate(1deg)}.quote blockquote{font:700 1.55rem/1.1 'Space Grotesk';letter-spacing:-.04em;margin:15px 0}.quote .react{font-size:.75rem;font-weight:800}.quote .reaction{position:absolute;right:18px;bottom:48px;font-size:2rem;opacity:0;transform:scale(.3);transition:.3s}.quote.loved .reaction{opacity:1;transform:scale(1.5) rotate(12deg)}.quote.loved{outline:3px solid var(--hot)}
+.awards{background:var(--paper)}.award-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.award{padding:22px 18px;border-radius:20px;border:1px solid var(--line);background:white;min-height:205px;cursor:pointer;transition:.25s}.award:hover{background:var(--ink);color:white;transform:translateY(-7px)}.award .medal{font-size:2.4rem}.award h3{font:700 1.25rem 'Space Grotesk';margin:16px 0 8px}.award p{font-size:.83rem;line-height:1.5;color:var(--muted)}.award:hover p{color:#d7cbdc}
+.quiz{background:var(--lime)}.quiz-box{max-width:760px;margin:auto;background:var(--ink);color:white;border-radius:28px;padding:clamp(25px,5vw,48px);box-shadow:12px 12px 0 var(--hot)}.quiz-box h2{font:700 clamp(2.5rem,6vw,4.8rem)/.95 'Space Grotesk';letter-spacing:-.07em;margin:15px 0 25px}.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quiz-option{background:#ffffff12;border:1px solid #ffffff35;color:white;border-radius:14px;padding:16px;text-align:left;font-weight:700;transition:.2s}.quiz-option:hover,.quiz-option.selected{background:var(--lime);color:var(--ink);border-color:var(--lime);transform:scale(1.02)}.quiz-result{display:none;margin-top:20px;padding:18px;border-radius:16px;background:#ffffff12;line-height:1.6}.quiz-result.show{display:block;animation:pop .4s ease}@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.final{background:linear-gradient(125deg,#ffc2dc,#c8b8ff 55%,#b9f3ed);text-align:center}.final h2{font-size:clamp(4rem,11vw,9rem);margin:20px auto;max-width:950px}.final h2 span{color:var(--hot);text-shadow:5px 5px 0 white}.final p{max-width:500px;margin:0 auto 26px;line-height:1.7;color:#55445b}.final-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.footer{padding:25px;text-align:center;font-size:.72rem;color:var(--muted);background:var(--paper)}
+.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;padding:13px 18px;border-radius:99px;z-index:100;opacity:0;pointer-events:none;transition:.3s;font-size:.82rem;box-shadow:0 10px 30px #24182d33}.toast.show{opacity:1;transform:translate(-50%,0)}.cursor-spark{position:fixed;pointer-events:none;z-index:90;font-size:15px;animation:fadeSpark .7s forwards}@keyframes fadeSpark{to{transform:translateY(-25px) scale(.2) rotate(45deg);opacity:0}}.floaties{position:absolute;inset:0;pointer-events:none;overflow:hidden}.floaties span{position:absolute;font-size:clamp(1.2rem,3vw,2.4rem);animation:float 8s ease-in-out infinite;opacity:.65}.floaties span:nth-child(1){top:12%;left:8%}.floaties span:nth-child(2){top:24%;right:8%;animation-delay:-2s}.floaties span:nth-child(3){bottom:13%;left:18%;animation-delay:-4s}.floaties span:nth-child(4){bottom:18%;right:16%;animation-delay:-1s}@keyframes float{50%{transform:translateY(-22px) rotate(18deg)}}.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.backtop{position:fixed;right:18px;bottom:18px;width:43px;height:43px;border:0;border-radius:14px;background:var(--ink);color:white;font-size:1.1rem;z-index:45;opacity:0;pointer-events:none;transition:.2s}.backtop.show{opacity:1;pointer-events:auto}.music-note{display:inline-block;animation:note 1s ease-in-out infinite alternate}@keyframes note{to{transform:translateY(-5px) rotate(12deg)}}.music-status{font-size:.65rem;opacity:.7;margin-left:5px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:330px;grid-row:1}.hero h1{font-size:clamp(4.4rem,18vw,7rem)}.hero{padding-top:110px}.section-head{display:block}.section-head p{margin-top:15px}.orbit-grid,.stats-grid{grid-template-columns:1fr 1fr}.quote-grid{grid-template-columns:1fr}.award-grid{grid-template-columns:1fr 1fr}.genre{grid-template-columns:120px 1fr 40px;gap:9px}.genre-name{font-size:.85rem}.quiz-options{grid-template-columns:1fr}.topbar{padding:10px 13px}.topbar .brand{font-size:.75rem}.pill{padding:8px 10px}.section-head h2{font-size:3.6rem}}
+@media(max-width:430px){.orbit-grid,.stats-grid{grid-template-columns:1fr}.hero-art{min-height:280px}.disc{width:250px}.award-grid{grid-template-columns:1fr 1fr}.genre{grid-template-columns:100px 1fr 34px}.genre-name{font-size:.78rem}.stat{min-height:155px}.stat .num{font-size:3.5rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">✳</span> CHAIMA.EXE <span class="mono" style="opacity:.5">/ 2026</span></a>
+  <div class="top-actions">
+    <button class="pill" onclick="document.querySelector('#quiz').scrollIntoView({behavior:'smooth'})">take the quiz ↘</button>
+    <button class="pill music-btn" id="musicToggle" onclick="toggleMusic()">♫ <span id="musicLabel">play the groove</span></button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="floaties"><span>💿</span><span>✷</span><span>💗</span><span>🪩</span></div>
+ <div class="wrap hero-grid">
+  <div class="reveal visible">
+   <span class="eyebrow"><i class="dot"></i> your year, but make it a campaign</span>
+   <h1 class="display">CHAIMA'S<br><em>2026</em><br>WRAPPED.</h1>
+   <p class="hero-copy">A year of big ideas, 47 open tabs (emotionally), creative detours and turning “wait, what if…” into actual projects. Your personal recap is ready.</p>
+   <div class="hero-cta"><button class="cta" onclick="document.querySelector('#algorithm').scrollIntoView({behavior:'smooth'})">Enter my universe ↗</button><button class="cta secondary" onclick="startGroove()">▶ activate main-character mode</button></div>
+   <p class="mono" style="margin-top:22px;color:#715c73">BEST EXPERIENCED WITH SOUND ON · NO BORING SLIDES ALLOWED</p>
+  </div>
+  <div class="hero-art reveal">
+   <div class="disc"></div><div class="sticker one">100%<br>IDEAS GIRL</div><div class="sticker two">SIDE QUEST<br>COLLECTOR ✦</div><span class="spark s1">✷</span><span class="spark s2">💿</span>
+  </div>
+ </div>
+ <div class="scrollhint">scroll to unwrap <span>↓</span></div>
+</section>
+
+<section class="manifesto" id="algorithm">
+ <div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">01 / your personal algorithm</span><h2 class="display">THE BRAIN<br><em>PLAYLIST.</em></h2></div><p>Four tabs were permanently open in your mind. Not a diagnosis. Just the data vibes.</p></div>
+  <div class="orbit-grid">
+   <article class="orbit-card reveal" onclick="toast('Your brain said: make it useful AND make it pretty.')"><small>01 · the strategist</small><div class="big">Make it<br>make sense.</div><span class="emoji">🧠</span><div class="tapnote">tap for your inner monologue ↗</div></article>
+   <article class="orbit-card reveal" onclick="toast('A blank page is just a campaign waiting to happen.')"><small>02 · the art director</small><div class="big">Make it<br>look like a feeling.</div><span class="emoji">🎨</span><div class="tapnote">tap for your inner monologue ↗</div></article>
+   <article class="orbit-card reveal" onclick="toast('You do not simply use tools. You find a way to make them work.')"><small>03 · the builder</small><div class="big">If it exists,<br>can I build it?</div><span class="emoji">🛠️</span><div class="tapnote">tap for your inner monologue ↗</div></article>
+   <article class="orbit-card reveal" onclick="toast('One more idea before bed. Famous last words.')"><small>04 · the curious one</small><div class="big">Wait… what<br>if we tried this?</div><span class="emoji">🪄</span><div class="tapnote">tap for your inner monologue ↗</div></article>
+  </div>
+ </div>
+</section>
+
+<section class="stats" id="stats">
+ <div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">02 / highly unofficial analytics</span><h2 class="display">THE YEAR<br>IN VIBES.</h2></div><p>Not measured by a dashboard. Measured by the number of times you said “let's make it better.”</p></div>
+  <div class="stats-grid">
+   <div class="stat reveal"><div class="num" data-count="999">0</div><p>ideas in the drafts folder</p><small>and counting…</small></div>
+   <div class="stat reveal"><div class="num" data-count="12">0</div><p>different creative directions</p><small>one brain, many departments</small></div>
+   <div class="stat reveal"><div class="num" data-count="1">0</div><p>very specific aesthetic</p><small>pink, but with a strategy</small></div>
+  </div>
+  <div class="genre-list reveal">
+   <div class="genre"><span class="genre-name">Creative strategy</span><div class="track"><div class="fill" data-width="94%"></div></div><span class="percent">94%</span></div>
+   <div class="genre"><span class="genre-name">Digital experiments</span><div class="track"><div class="fill" data-width="88%"></div></div><span class="percent">88%</span></div>
+   <div class="genre"><span class="genre-name">Design rabbit holes</span><div class="track"><div class="fill" data-width="86%"></div></div><span class="percent">86%</span></div>
+   <div class="genre"><span class="genre-name">Career plotting</span><div class="track"><div class="fill" data-width="79%"></div></div><span class="percent">79%</span></div>
+   <div class="genre"><span class="genre-name">“One tiny edit”</span><div class="track"><div class="fill" data-width="100%"></div></div><span class="percent">∞</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="timeline" id="plot">
+ <div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">03 / plot development</span><h2 class="display">NOT A<br>STRAIGHT LINE.</h2></div><p>Some years are chapters. This one was a browser window with 26 tabs and a surprisingly good plot.</p></div>
+  <div class="timeline-list">
+   <div class="moment reveal"><div class="moment-card"><span class="mono">the academic era</span><h3>Master's mode: activated 🎓</h3><p>Second-year Digital Marketing, mémoire season approaching, and the mission to make the academic work feel relevant to the real world.</p></div></div>
+   <div class="moment reveal"><div class="moment-card"><span class="mono">the agency chapter</span><h3>New desk, new perspective 💼</h3><p>Getting ready for the SAME TEAM stage: moving from classroom concepts into agency life, briefs, ideas and execution.</p></div></div>
+   <div class="moment reveal"><div class="moment-card"><span class="mono">the maker arc</span><h3>“I can probably build that.” 💻</h3><p>Portfolio experiments, chatbot thinking, FlutterFlow, Figma and the occasional “why is this button not doing what I want?” moment.</p></div></div>
+   <div class="moment reveal"><div class="moment-card"><span class="mono">the creative director in you</span><h3>Ideas with a point of view ✨</h3><p>From brand concepts to campaign hooks: not just making things pretty, but finding the angle people will actually remember.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="interactive" id="quotes">
+ <div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">04 / things you would absolutely say</span><h2 class="display">THE CHAIMA<br>ENERGY.</h2></div><p>Tap a card to stamp it with your reaction. These are lovingly reconstructed vibes, not verbatim transcripts.</p></div>
+  <div class="quote-grid">
+   <button class="quote reveal" onclick="react(this,'💅')"><span class="mono">the quality-control department</span><blockquote>“I like it… but can we make it more original?”</blockquote><span class="react">TAP TO APPROVE ↗</span><span class="reaction">💅</span></button>
+   <button class="quote reveal" onclick="react(this,'👀')"><span class="mono">the idea department</span><blockquote>“No, I want something people haven't already seen.”</blockquote><span class="react">TAP TO APPROVE ↗</span><span class="reaction">👀</span></button>
+   <button class="quote reveal" onclick="react(this,'🪩')"><span class="mono">the visual department</span><blockquote>“It needs to feel like an actual experience.”</blockquote><span class="react">TAP TO APPROVE ↗</span><span class="reaction">🪩</span></button>
+  </div>
+ </div>
+</section>
+
+<section class="awards" id="awards">
+ <div class="wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">05 / the award ceremony</span><h2 class="display">PLEASE HOLD<br>FOR APPLAUSE.</h2></div><p>These awards are unofficial, extremely specific and fully deserved. Tap to collect your little speech.</p></div>
+  <div class="award-grid">
+   <article class="award reveal" onclick="toast('For refusing to settle for the first idea. Ever. 🏆')"><div class="medal">🏆</div><h3>The “One More Concept” Award</h3><p>Because the first idea is only the warm-up.</p></article>
+   <article class="award reveal" onclick="toast('For making the details do the heavy lifting. ✨')"><div class="medal">🎀</div><h3>Chief Aesthetic Officer</h3><p>Visual taste with a side of strategic thinking.</p></article>
+   <article class="award reveal" onclick="toast('For learning by opening the tool and figuring it out. 💻')"><div class="medal">🧩</div><h3>Professional Tab Opener</h3><p>Research, test, tweak, repeat. The cycle continues.</p></article>
+   <article class="award reveal" onclick="toast('For having a plan, a backup plan and a moodboard. 📌')"><div class="medal">🪄</div><h3>Future-You's Favourite</h3><p>Quietly building a portfolio of possibilities.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="quiz" id="quiz">
+ <div class="wrap">
+  <div class="quiz-box reveal">
+   <span class="eyebrow">06 / personality test, highly scientific</span>
+   <h2>WHICH CHAIMA<br>ERA ARE YOU IN?</h2>
+   <p style="color:#d8cbdc;line-height:1.6;margin-bottom:23px">Pick the instinct that feels most like you today. Your current era will be revealed.</p>
+   <div class="quiz-options">
+    <button class="quiz-option" onclick="chooseEra(this,'The Creative Director','You see the big idea before everyone else sees the brief. Your superpower: turning a vibe into a concept.')">🎨 I need to make something iconic.</button>
+    <button class="quiz-option" onclick="chooseEra(this,'The Digital Explorer','New tool? New platform? New rabbit hole. You learn by experimenting and somehow make it a project.')">🧪 I want to test something new.</button>
+    <button class="quiz-option" onclick="chooseEra(this,'The Strategy Girl','You are connecting the dots, finding the insight and making sure the pretty idea has a purpose.')">🧠 I need a plan that actually works.</button>
+    <button class="quiz-option" onclick="chooseEra(this,'The Main-Character Multitasker','A little bit of everything, a lot of ambition. The plot is still unfolding — and that is the fun part.')">🪩 I have five ideas at once.</button>
+   </div>
+   <div class="quiz-result" id="quizResult" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="final" id="outro">
+ <div class="floaties"><span>💖</span><span>✷</span><span>🪩</span><span>💿</span></div>
+ <div class="wrap reveal">
+  <span class="eyebrow">07 / end credits? absolutely not.</span>
+  <h2 class="display">TO BE<br><span>CONTINUED.</span></h2>
+  <p>2026 wasn't about having every answer. It was about asking better questions, trying things before feeling ready and making the journey look a little more like you.</p>
+  <div class="final-actions"><button class="cta" onclick="window.scrollTo({top:0,behavior:'smooth'})">Replay my year ↗</button><button class="cta secondary" onclick="shareWrapped()">Share this little universe ✦</button></div>
+  <p class="mono" style="margin-top:30px">MADE OF IDEAS, DEADLINES & A VERY SPECIFIC FONT OPINION.</p>
+ </div>
+</section>
+</main>
+<footer class="footer">CHAIMA'S WRAPPED · 2026 · AN UNOFFICIAL RECAP OF A YEAR IN PROGRESS ✳</footer>
+<div class="toast" id="toast" role="status"></div>
+<button class="backtop" id="backtop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+<script>
+// Original, browser-synthesised funky loop. No external song or copyrighted recording.
+let audioCtx=null, grooveTimer=null, grooveOn=false, step=0, master=null;
+function startGroove(){
+ if(grooveOn){return}
+ const AC=window.AudioContext||window.webkitAudioContext;
+ if(!AC){toast('Your browser does not support the groove — but the vibe remains.');return}
+ audioCtx=audioCtx||new AC(); audioCtx.resume();
+ master=audioCtx.createGain(); master.gain.value=.19; master.connect(audioCtx.destination);
+ const bpm=108, beat=60/bpm;
+ function kick(t){let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.setValueAtTime(130,t);o.frequency.exponentialRampToValueAtTime(48,t+.14);g.gain.setValueAtTime(.9,t);g.gain.exponentialRampToValueAtTime(.001,t+.19);o.connect(g);g.connect(master);o.start(t);o.stop(t+.2)}
+ function noise(t,dur,vol,filter){let n=audioCtx.createBufferSource(),b=audioCtx.createBuffer(1,audioCtx.sampleRate*dur,audioCtx.sampleRate),data=b.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;n.buffer=b;let f=audioCtx.createBiquadFilter();f.type=filter;f.frequency.value=filter==='highpass'?6500:1800;let g=audioCtx.createGain();g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+dur);n.connect(f);f.connect(g);g.connect(master);n.start(t);n.stop(t+dur)}
+ function bass(t,freq,d=.18){let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sawtooth';o.frequency.setValueAtTime(freq,t);g.gain.setValueAtTime(.22,t);g.gain.exponentialRampToValueAtTime(.001,t+d);let lp=audioCtx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=420;o.connect(lp);lp.connect(g);g.connect(master);o.start(t);o.stop(t+d)}
+ const notes=[55,55,73.42,82.41,55,55,98,82.41,55,55,73.42,82.41,110,98,82.41,73.42];
+ function tick(){if(!grooveOn)return;let now=audioCtx.currentTime+.03, s=step%16;if(s%4===0)kick(now);if(s===4||s===12)noise(now,.16,.24,'lowpass');if(s%2===0)noise(now,.045,.09,'highpass');if([0,3,6,8,11,14].includes(s))bass(now,notes[s],.17);step++;grooveTimer=setTimeout(tick,beat/4*1000)}
+ grooveOn=true;step=0;tick();document.getElementById('musicLabel').textContent='groove on';document.getElementById('musicToggle').innerHTML='♫ <span id="musicLabel">groove on</span>';toast('Funky mode activated. 🪩');
+}
+function stopGroove(){grooveOn=false;clearTimeout(grooveTimer);if(master){master.gain.setTargetAtTime(.0001,audioCtx.currentTime,.08)}document.getElementById('musicToggle').innerHTML='♫ <span id="musicLabel">play the groove</span>'}
+function toggleMusic(){if(grooveOn){stopGroove();toast('Sound off. Vibe still on.')}else startGroove()}
+function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
+function react(el,emoji){el.classList.toggle('loved');el.querySelector('.reaction').textContent=emoji;toast(el.classList.contains('loved')?'Stamped. This is canon. '+emoji:'Reaction removed.')}
+function chooseEra(el,name,desc){document.querySelectorAll('.quiz-option').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');let box=document.getElementById('quizResult');box.innerHTML='<strong style="font:700 1.5rem Space Grotesk;color:#d9ff68">'+name+'</strong><br>'+desc;box.classList.add('show');}
+function shareWrapped(){let data={title:"Chaima's 2026 Wrapped",text:"A year of big ideas, creative detours and main-character energy. ✳",url:location.href};if(navigator.share)navigator.share(data).catch(()=>{});else if(navigator.clipboard){navigator.clipboard.writeText(location.href);toast('Link copied — send your Wrapped to the group chat!')}else toast('Your Wrapped is ready to share!')}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');e.target.querySelectorAll?.('.fill').forEach(x=>x.style.width=x.dataset.width||'0');e.target.querySelectorAll?.('[data-count]').forEach(x=>{if(x.dataset.done)return;x.dataset.done='1';let target=+x.dataset.count,start=0,duration=1100,t0=performance.now();function count(t){let p=Math.min((t-t0)/duration,1);x.textContent=Math.floor(target*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(count)}requestAnimationFrame(count)})}}),{threshold:.16});
+document.querySelectorAll('.reveal,.stat,.genre-list').forEach(el=>observer.observe(el));
+window.addEventListener('scroll',()=>{let max=document.documentElement.scrollHeight-innerHeight;document.getElementById('progress').style.width=(scrollY/max*100)+'%';document.getElementById('backtop').classList.toggle('show',scrollY>650)});
+document.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')return;let s=document.createElement('span');s.className='cursor-spark';s.textContent=['✦','✧','♡','✳'][Math.floor(Math.random()*4)];s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),750)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName!=='BUTTON'&&e.target.tagName!=='A'&&!grooveOn)startGroove();if(e.key==='Escape'&&grooveOn)stopGroove()});
+</script>
+</body></html>
